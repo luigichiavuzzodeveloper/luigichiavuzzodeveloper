@@ -38,9 +38,9 @@ I enjoy exploring how software works, experimenting with different technologies 
   <img src="https://skillicons.dev/icons?i=mysql,docker,git&theme=dark" alt="MySQL, Docker and Git" />
 </p><p align="center">
   <sub>Technologies and tools I work with and continue to explore.</sub>
-</p> ## connect
+</p>> connect
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/luigichiavuzzodeveloper">
     <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub" />
   </a>
   <!-- Add LinkedIn or email badges here when you want to share those details. -->
